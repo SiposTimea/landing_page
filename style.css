@@ -1,0 +1,186 @@
+/* Roboto font-family has been downloaded on pc*/
+body {
+    font-family: "Roboto", "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* this styles the header section*/
+.header {
+    background-color: #1F2937;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 150px 100px;
+}
+
+.header_logo {
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+/* this contains the logo and the nav links displayed with flex*/
+.container_logo_links {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 150px;
+    
+    
+}
+
+/* these are the nav links in the header*/
+ul {
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    gap: 30px;
+    margin: 0;
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
+    margin: 0;
+}
+
+h2 {
+    font-size: 18px;
+    font-weight: 400 ;
+    color: #E5E7EB;
+    margin: 0;
+}
+
+/* this styles the sign up button */
+.header_button {
+    background-color: #3882F6;
+    color: #E5E7EB;
+    font-size: 16px;
+    border: #3882F6;
+    border-radius: 5px;
+    padding: 5px 30px;
+    margin-top: 8px;
+}
+
+/* this contains the image */
+.image_placeholder {
+    height: 200px;
+    width: 500px;
+    background-color: rgb(131, 132, 132);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ 
+/* this contains the 2 heading text, the sign up button and the image */
+.hero {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 100px;
+}
+
+/* this is a div for the 2 heading text and the sign up button. */
+.hero_text {
+    height: 50px;
+    width: 450px;
+}
+
+/* this is the 2nd section of the page where are 4 images with subtext */
+.image-section {
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    gap: 52px;
+}
+
+.title {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    text-align: center;
+    margin: 32px 0;
+}
+
+.icons {
+    height: 150px;
+    width: 150px;
+    border: 3px solid #3882F6;
+    border-radius: 10px;
+}
+
+.text {
+    margin: 0;
+    padding: 0;
+    margin-top: 160px; 
+}
+
+/* this is the 3rd section of the page where are some quotes*/
+.quote-section {
+    background-color: #E5E7EB;
+    color: #1F2937;
+    font-size: 36px;
+    font-weight: 300;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* this contains a quote and the writer of the quote*/
+.quotes {
+    font-style: italic;
+    width: 808px;
+    margin: 100px 0px;    
+}
+
+.quote-writer{
+    margin: 0;
+    text-align: end;
+    font-weight: bold;
+}
+
+/* this is a call to action section where are a text container and a button aligned with flex*/
+.call-to-action-section {
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.action-container {
+    width: 900px;
+    height: 100px;
+    margin-top: 100px;
+    padding: 10px;
+    background-color: #3882F6;
+    color: #E5E7EB;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.action-text {
+    font-size: 16px;
+}
+
+.action-button {
+    font-size: 16px;
+    color: #E5E7EB;
+    background-color: #3882F6;
+    border: 2px solid #E5E7EB;
+    border-radius: 5px;
+    padding: 5px 20px;
+}
+
+.footer {
+    background-color: #1F2937;
+    color: #E5E7EB;
+    text-align: center;
+    padding: 25px 0;
+}

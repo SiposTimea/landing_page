@@ -33,3 +33,5 @@ Color: #1F2937
 Weight: 300
 Font style: italic
 
+The website I am creating has 4 main sections (and a footer).
+
